@@ -1,0 +1,13 @@
+package com.example.ticketrush.repository;
+
+import com.example.ticketrush.entity.Order;
+import com.example.ticketrush.entity.User;
+import jakarta.persistence.LockModeType;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Lock;
+
+import java.util.Optional;
+
+public interface OrderRepository extends JpaRepository<Order, Long>{
+
+}
